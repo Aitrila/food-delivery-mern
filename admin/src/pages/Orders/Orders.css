@@ -1,0 +1,55 @@
+.order-item{
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr;
+    align-items: start;
+    gap: 30px;
+    border: 1px solid tomato;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #505050;
+}
+.order-item{
+    background:#fff;
+    border-radius:12px;
+    border:1px solid #e5e5e5;
+    padding:20px;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+    transition:.3s;
+}
+.order-item:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+.order-item-food,
+.order-item-name{
+    font-weight: 600;
+}
+.order-item-name{
+    margin: 15px 0 5px 0;
+}
+.order-item-address{
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+.order-item select{
+    background-color: #ffe8e4;
+    border: 1px solid tomato;
+    padding: 8px 12px;
+    border-radius: 5px;
+    outline: none;
+    cursor: pointer;
+}
+@media (max-width: 1000px){
+
+    .order-item{
+        grid-template-columns: 0.5fr 2fr;
+        gap: 15px;
+        font-size: 12px;
+    }
+
+    .order-item select{
+        font-size: 12px;
+        padding: 6px;
+    }
+}
